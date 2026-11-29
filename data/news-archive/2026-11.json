@@ -3125,6 +3125,29 @@
    "police": {
     "status": "unplaced"
    }
+  },
+  {
+   "id": "18dfc393e632",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/part-warwickshire-huge-rise-shoplifting-34982250",
+   "source": "CoventryLive",
+   "title": "The part of Warwickshire with huge rise in shoplifting crimes - and most are getting away with it",
+   "published": "2026-11-29T15:00:00.000Z",
+   "category": "shoplifting",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Crime",
+    "West Midlands Police",
+    "Warwickshire Police",
+    "Coventry Police",
+    "Warwickshire",
+    "Nuneaton"
+   ],
+   "police": {
+    "status": "unplaced"
+   }
   }
  ]
 }
