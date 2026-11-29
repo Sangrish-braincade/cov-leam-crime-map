@@ -3022,6 +3022,109 @@
      "2026-11"
     ]
    }
+  },
+  {
+   "id": "779f6c3f4150",
+   "url": "https://www.coventrytelegraph.net/news/local-news/angry-brother-spared-jail-after-34965114",
+   "source": "CoventryLive",
+   "title": "Angry brother spared jail after 'headbutting sister in drunken row'",
+   "published": "2026-11-29T05:00:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Warwick",
+    "Crime",
+    "Courts",
+    "Birmingham",
+    "Premium"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "e441dec4f05e",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-gang-jailed-after-threatening-34963786",
+   "source": "CoventryLive",
+   "title": "Coventry gang jailed after threatening staff during JD Sports and Co-Op robbery spree",
+   "published": "2026-11-29T05:30:00.000Z",
+   "category": "robbery",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Crime"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "19e8db78506d",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/pedestrian-seriously-injured-coventry-crash-34981801",
+   "source": "CoventryLive",
+   "title": "Pedestrian seriously injured in Coventry crash as major road closed",
+   "published": "2026-11-29T07:41:47.000Z",
+   "category": "other-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Stoney Stanton Road",
+     "lat": 52.42114,
+     "lng": -1.49652,
+     "mentions": 2
+    },
+    {
+     "name": "Ordnance Road",
+     "lat": 52.41971,
+     "lng": -1.49761,
+     "mentions": 2
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Stoney Stanton Road, Stoke Heath",
+    "lat": 52.42114,
+    "lng": -1.49652,
+    "precision": "street"
+   },
+   "tags": [
+    "West Midlands Police",
+    "Coventry Police",
+    "Traffic and Travel",
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "id": "97f14464deda",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/huge-drop-coventry-crime-shoplifting-34972951",
+   "source": "CoventryLive",
+   "title": "Huge drop in Coventry crime - but shoplifting figures are soaring",
+   "published": "2026-11-29T11:00:00.000Z",
+   "category": "shoplifting",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "ldrcontent",
+    "Premium",
+    "Crime",
+    "West Midlands Police"
+   ],
+   "police": {
+    "status": "unplaced"
+   }
   }
  ]
 }
