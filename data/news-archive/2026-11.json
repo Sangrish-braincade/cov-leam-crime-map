@@ -3148,6 +3148,148 @@
    "police": {
     "status": "unplaced"
    }
+  },
+  {
+   "id": "efcf81863ecd",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/police-make-astonishing-discovery-after-34968379",
+   "source": "CoventryLive",
+   "title": "Police make astonishing discovery after going upstairs at Coventry restaurant",
+   "published": "2026-11-30T05:00:00.000Z",
+   "category": "drugs",
+   "court": true,
+   "streets": [
+    {
+     "name": "Hipswell Highway",
+     "lat": 52.41065,
+     "lng": -1.45938,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Wyken",
+     "lat": 52.41839,
+     "lng": -1.4591
+    }
+   ],
+   "place": {
+    "label": "Hipswell Highway, Stoke Hill",
+    "lat": 52.41065,
+    "lng": -1.45938,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "Drugs",
+    "Cannabis",
+    "Courts",
+    "Wyken",
+    "Premium"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "c0d3a5fe37bf",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/man-due-court-over-coventry-34985166",
+   "source": "CoventryLive",
+   "title": "Man due in court over Coventry crash which left pedestrian seriously injured",
+   "published": "2026-11-30T10:29:27.000Z",
+   "category": "drugs",
+   "court": false,
+   "streets": [
+    {
+     "name": "Stoney Stanton Road",
+     "lat": 52.42114,
+     "lng": -1.49652,
+     "mentions": 1
+    },
+    {
+     "name": "Ordnance Road",
+     "lat": 52.41971,
+     "lng": -1.49761,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Stoney Stanton Road, Stoke Heath",
+    "lat": 52.42114,
+    "lng": -1.49652,
+    "precision": "street"
+   },
+   "tags": [
+    "Courts",
+    "Crime",
+    "West Midlands Police"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "id": "d96ab83406a9",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-man-avoids-jail-after-34964236",
+   "source": "CoventryLive",
+   "title": "Coventry man avoids jail after woman forced to drink washing-up liquid in kidnap ordeal",
+   "published": "2026-11-30T12:26:49.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Crime"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "564c764b758e",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/michael-ababio-murder-sentencing-live-34983983",
+   "source": "CoventryLive",
+   "title": "Michael Ababio murder sentencing - latest updates",
+   "published": "2026-11-30T12:52:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Broad Street",
+     "lat": 52.42685,
+     "lng": -1.49701,
+     "mentions": 3
+    }
+   ],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    }
+   ],
+   "place": {
+    "label": "Broad Street, Edgwick",
+    "lat": 52.42685,
+    "lng": -1.49701,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "West Midlands Police",
+    "Coventry Police",
+    "Crime",
+    "Courts",
+    "Foleshill"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
