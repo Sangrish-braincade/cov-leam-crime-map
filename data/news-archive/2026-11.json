@@ -3290,6 +3290,175 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "13b4f8024d66",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/warwick-park-murals-vandalised-thugs-34986972",
+   "source": "CoventryLive",
+   "title": "Warwick park murals vandalised by thugs as police 'extremely disappointed'",
+   "published": "2026-11-30T15:14:22.000Z",
+   "category": "criminal-damage-arson",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Warwick",
+    "Warwickshire",
+    "Warwickshire Police"
+   ],
+   "police": {
+    "status": "unplaced"
+   }
+  },
+  {
+   "id": "93463b05b08a",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/gang-jailed-over-revenge-attack-34988073",
+   "source": "CoventryLive",
+   "title": "Gang jailed over 'revenge attack' on Coventry teenager Michael Ababio",
+   "published": "2026-11-30T16:38:47.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    }
+   ],
+   "place": {
+    "label": "Foleshill",
+    "lat": 52.43357,
+    "lng": -1.49447,
+    "precision": "area"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "Courts",
+    "West Midlands Police",
+    "Coventry Police",
+    "Foleshill"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "88172d2980b9",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/mum-murdered-cov-teenager-fights-34987886",
+   "source": "CoventryLive",
+   "title": "Mum of murdered Cov teenager fights back tears as she pleads for justice and says 'he will always be our son'",
+   "published": "2026-11-30T16:44:29.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    }
+   ],
+   "place": {
+    "label": "Foleshill",
+    "lat": 52.43357,
+    "lng": -1.49447,
+    "precision": "area"
+   },
+   "tags": [
+    "Courts",
+    "Crime",
+    "West Midlands Police",
+    "Coventry Police",
+    "Foleshill"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "9a11e51d0fff",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/chilling-cctv-final-moments-killers-34970636",
+   "source": "CoventryLive",
+   "title": "Chilling CCTV of final moments of killers' chase ahead of fatal Michael Ababio stabbing",
+   "published": "2026-11-30T17:04:42.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Holmsdale Road",
+     "lat": 52.42826,
+     "lng": -1.49776,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    }
+   ],
+   "place": {
+    "label": "Holmsdale Road, Edgwick",
+    "lat": 52.42826,
+    "lng": -1.49776,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "Foleshill",
+    "West Midlands Police",
+    "Courts"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "id": "6d0161950ad6",
+   "url": "https://www.bbc.co.uk/news/articles/cqjd70yl37r5o",
+   "source": "BBC News",
+   "title": "Group jailed for stabbing Coventry teenager in drugs row",
+   "published": "2026-11-30T18:00:51.818Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Broad Street",
+     "lat": 52.42685,
+     "lng": -1.49701,
+     "mentions": 3
+    }
+   ],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    },
+    {
+     "name": "Hatton",
+     "lat": 52.30073,
+     "lng": -1.64326
+    }
+   ],
+   "place": {
+    "label": "Broad Street, Edgwick",
+    "lat": 52.42685,
+    "lng": -1.49701,
+    "precision": "street"
+   },
+   "tags": [],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
