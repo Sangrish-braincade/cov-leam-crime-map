@@ -1,0 +1,206 @@
+{
+ "month": "2026-12",
+ "articles": [
+  {
+   "id": "daafd9b983f2",
+   "url": "https://www.coventrytelegraph.net/news/local-news/gas-engineer-raped-sexually-assaulted-34968396",
+   "source": "CoventryLive",
+   "title": "Gas engineer 'raped and sexually assaulted teenage girl in 90-minute attack'",
+   "published": "2026-12-01T05:00:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Masters Road",
+     "lat": 52.27333,
+     "lng": -1.52628,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Masters Road, Whitnash",
+    "lat": 52.27333,
+    "lng": -1.52628,
+    "precision": "street"
+   },
+   "tags": [
+    "Leamington Spa",
+    "Courts",
+    "Warwickshire",
+    "Warwickshire Police",
+    "Premium",
+    "Crime"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "3790f5d2702a",
+   "url": "https://www.bbc.co.uk/news/articles/cxr5grl5zmm1o",
+   "source": "BBC News",
+   "title": "The barrister who unravelled Bromsgrove killer Tracie Andrews' road rage lies",
+   "published": "2026-12-01T06:21:15.272Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Hatton",
+     "lat": 52.30073,
+     "lng": -1.64326
+    }
+   ],
+   "place": {
+    "label": "Hatton",
+    "lat": 52.30073,
+    "lng": -1.64326,
+    "precision": "area"
+   },
+   "tags": [],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "4e03ef1602fe",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/police-raid-rugby-airbnb-property-34987863",
+   "source": "CoventryLive",
+   "title": "Police raid Rugby Airbnb property and seize drugs and cash as man jailed",
+   "published": "2026-12-01T06:30:00.000Z",
+   "category": "drugs",
+   "court": true,
+   "streets": [
+    {
+     "name": "Hillmorton Road",
+     "lat": 52.43922,
+     "lng": -1.46552,
+     "mentions": 2
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Hillmorton Road, Wood End",
+    "lat": 52.43922,
+    "lng": -1.46552,
+    "precision": "street"
+   },
+   "tags": [
+    "Rugby",
+    "Warwickshire",
+    "Warwickshire Police",
+    "Crime",
+    "Courts"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "39b5b784fe64",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/face-violent-thug-who-inflicted-34989712",
+   "source": "CoventryLive",
+   "title": "Face of violent thug who inflicted three fatal blows on Coventry teen Michael Ababio",
+   "published": "2026-12-01T10:41:32.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Jardine Crescent",
+     "lat": 52.40915,
+     "lng": -1.58046,
+     "mentions": 1
+    },
+    {
+     "name": "Matterson Road",
+     "lat": 52.42022,
+     "lng": -1.5241,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    }
+   ],
+   "place": {
+    "label": "Jardine Crescent, Mount Nod",
+    "lat": 52.40915,
+    "lng": -1.58046,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "Courts",
+    "West Midlands Police",
+    "Coventry Police",
+    "Foleshill"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "a61f08a5ccb1",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/man-seriously-injured-after-being-34993046",
+   "source": "CoventryLive",
+   "title": "Man seriously injured after being hit by car in Coventry",
+   "published": "2026-12-01T14:00:11.000Z",
+   "category": "other-crime",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Coventry",
+    "West Midlands Ambulance Service"
+   ],
+   "police": {
+    "status": "unplaced"
+   }
+  },
+  {
+   "id": "b4fa0f853883",
+   "url": "https://www.bbc.co.uk/news/articles/c68j4wl8ryz0o",
+   "source": "BBC News",
+   "title": "Four jailed over man's kidnap and torture in Coventry",
+   "published": "2026-12-01T16:01:45.320Z",
+   "category": "other-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Copland Place",
+     "lat": 52.39928,
+     "lng": -1.58326,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Tile Hill",
+     "lat": 52.40256,
+     "lng": -1.58357
+    },
+    {
+     "name": "Hatton",
+     "lat": 52.30073,
+     "lng": -1.64326
+    }
+   ],
+   "place": {
+    "label": "Copland Place, Tile Hill",
+    "lat": 52.39928,
+    "lng": -1.58326,
+    "precision": "street"
+   },
+   "tags": [],
+   "police": {
+    "status": "court"
+   }
+  }
+ ]
+}
