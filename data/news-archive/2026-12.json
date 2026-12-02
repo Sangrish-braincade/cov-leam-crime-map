@@ -201,6 +201,134 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "491697fa15c6",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/family-coventry-man-killed-over-34995870",
+   "source": "CoventryLive",
+   "title": "Family of Coventry man killed over £1m heroin debt make emotional plea",
+   "published": "2026-12-02T07:37:44.000Z",
+   "category": "drugs",
+   "court": true,
+   "streets": [
+    {
+     "name": "Copland Place",
+     "lat": 52.39928,
+     "lng": -1.58326,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Tile Hill",
+     "lat": 52.40256,
+     "lng": -1.58357
+    }
+   ],
+   "place": {
+    "label": "Copland Place, Tile Hill",
+    "lat": 52.39928,
+    "lng": -1.58326,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "West Midlands Police",
+    "Coventry Police",
+    "Courts",
+    "Tile Hill"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "7331eb1a3ac9",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/police-dog-helps-catch-knifepoint-34997450",
+   "source": "CoventryLive",
+   "title": "Police dog helps catch knifepoint robber and e-bike thieves in Coventry",
+   "published": "2026-12-02T13:03:11.000Z",
+   "category": "robbery",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Coventry",
+    "Crime",
+    "West Midlands Police",
+    "Coventry Police"
+   ],
+   "police": {
+    "status": "unplaced"
+   }
+  },
+  {
+   "id": "cd8057bdc1e7",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wr95vn87eo",
+   "source": "BBC News",
+   "title": "Police apologise to Mark Billington's family for investigation failures",
+   "published": "2026-12-02T13:43:49.735Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Packington Lane",
+     "lat": 52.47405,
+     "lng": -1.65306,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Meriden",
+     "lat": 52.43732,
+     "lng": -1.64712
+    }
+   ],
+   "place": {
+    "label": "Packington Lane, Maxstoke",
+    "lat": 52.47405,
+    "lng": -1.65306,
+    "precision": "street"
+   },
+   "tags": [],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12",
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "id": "ecdc06977a58",
+   "url": "https://www.bbc.co.uk/news/articles/cvp86917204zo",
+   "source": "BBC News",
+   "title": "Leeson Polyurethanes sentenced for fire that killed worker",
+   "published": "2026-12-02T16:06:59.287Z",
+   "category": "other-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Hermes Close",
+     "lat": 52.27624,
+     "lng": -1.54379,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Hermes Close, Warwick Gates",
+    "lat": 52.27624,
+    "lng": -1.54379,
+    "precision": "street"
+   },
+   "tags": [],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
