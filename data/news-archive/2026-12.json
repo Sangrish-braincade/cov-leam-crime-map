@@ -329,6 +329,179 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "cbff996e24af",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-mum-avoids-jail-after-34968887",
+   "source": "CoventryLive",
+   "title": "Coventry mum avoids jail after admitting arson at family home with toddler inside",
+   "published": "2026-12-03T05:02:00.000Z",
+   "category": "criminal-damage-arson",
+   "court": true,
+   "streets": [
+    {
+     "name": "Holyhead Road",
+     "lat": 52.41575,
+     "lng": -1.53661,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Holyhead Road, Chapelfields",
+    "lat": 52.41575,
+    "lng": -1.53661,
+    "precision": "street"
+   },
+   "tags": [
+    "Crime",
+    "Courts"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "2540a77b98e0",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/moment-police-catch-teenage-killers-35000997",
+   "source": "CoventryLive",
+   "title": "Watch moment police catch teenage killers from Coventry",
+   "published": "2026-12-03T07:00:00.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Matterson Road",
+     "lat": 52.42022,
+     "lng": -1.5241,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    }
+   ],
+   "place": {
+    "label": "Matterson Road, Coundon",
+    "lat": 52.42022,
+    "lng": -1.5241,
+    "precision": "street"
+   },
+   "tags": [
+    "West Midlands Police",
+    "Coventry Police",
+    "Crime",
+    "Foleshill"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12",
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "id": "7b87eae6a7f9",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/daughter-johnny-robbins-tells-kidnapping-34998683",
+   "source": "CoventryLive",
+   "title": "Daughter of Johnny Robbins tells kidnapping gang 'you took my entire childhood'",
+   "published": "2026-12-03T10:00:00.000Z",
+   "category": "robbery",
+   "court": true,
+   "streets": [
+    {
+     "name": "Duncroft Avenue",
+     "lat": 52.42853,
+     "lng": -1.53473,
+     "mentions": 1
+    },
+    {
+     "name": "Banner Lane",
+     "lat": 52.40712,
+     "lng": -1.59671,
+     "mentions": 1
+    },
+    {
+     "name": "Cromwell Lane",
+     "lat": 52.38788,
+     "lng": -1.60091,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Tile Hill",
+     "lat": 52.40256,
+     "lng": -1.58357
+    }
+   ],
+   "place": {
+    "label": "Duncroft Avenue, Coundon",
+    "lat": 52.42853,
+    "lng": -1.53473,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "West Midlands Police",
+    "Coventry Police",
+    "Courts",
+    "Tile Hill",
+    "Premium"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "b29bfe0817da",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/man-named-charged-after-knife-35005270",
+   "source": "CoventryLive",
+   "title": "Man named and charged after knife found in Coventry",
+   "published": "2026-12-03T14:44:59.000Z",
+   "category": "other-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Doncaster Close",
+     "lat": 52.4273,
+     "lng": -1.46014,
+     "mentions": 2
+    }
+   ],
+   "areas": [
+    {
+     "name": "Wyken",
+     "lat": 52.41839,
+     "lng": -1.4591
+    }
+   ],
+   "place": {
+    "label": "Doncaster Close, Manor Farm Estate",
+    "lat": 52.4273,
+    "lng": -1.46014,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "West Midlands Police",
+    "Coventry Police",
+    "Courts",
+    "Drugs"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12",
+     "2026-11"
+    ]
+   }
   }
  ]
 }
