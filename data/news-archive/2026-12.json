@@ -502,6 +502,39 @@
      "2026-11"
     ]
    }
+  },
+  {
+   "id": "57d848358bab",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/police-appeal-find-man-face-35014273",
+   "source": "CoventryLive",
+   "title": "Police appeal to find man in face paint after earphone stolen in Coventry",
+   "published": "2026-12-05T09:23:15.000Z",
+   "category": "other-theft",
+   "court": false,
+   "streets": [
+    {
+     "name": "Greyfriars Lane",
+     "lat": 52.40647,
+     "lng": -1.51053,
+     "mentions": 2
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Greyfriars Lane, Coventry",
+    "lat": 52.40647,
+    "lng": -1.51053,
+    "precision": "street"
+   },
+   "tags": [
+    "West Midlands Police"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
