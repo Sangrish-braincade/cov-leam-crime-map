@@ -678,6 +678,53 @@
    "police": {
     "status": "unplaced"
    }
+  },
+  {
+   "id": "830236974fba",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/man-46-charged-after-teenage-35019168",
+   "source": "CoventryLive",
+   "title": "Man, 46, charged after teenage boy 'stabbed in Coventry city centre'",
+   "published": "2026-12-06T17:16:10.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Trinity Street",
+     "lat": 52.40972,
+     "lng": -1.50936,
+     "mentions": 2
+    },
+    {
+     "name": "Elizabeth Road",
+     "lat": 52.27955,
+     "lng": -1.53987,
+     "mentions": 2
+    }
+   ],
+   "areas": [
+    {
+     "name": "Coventry city centre",
+     "lat": 52.4081,
+     "lng": -1.5106
+    }
+   ],
+   "place": {
+    "label": "Trinity Street, Coventry",
+    "lat": 52.40972,
+    "lng": -1.50936,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry City Centre",
+    "Nuneaton",
+    "West Midlands Police"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
