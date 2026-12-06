@@ -535,6 +535,66 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "8161486f4a09",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/extraordinary-lengths-michael-ababios-killers-34969526",
+   "source": "CoventryLive",
+   "title": "The extraordinary lengths Michael Ababio's killers went to to avoid being caught",
+   "published": "2026-12-06T05:00:00.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Holmsdale Road",
+     "lat": 52.42826,
+     "lng": -1.49776,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    }
+   ],
+   "place": {
+    "label": "Holmsdale Road, Edgwick",
+    "lat": 52.42826,
+    "lng": -1.49776,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "West Midlands Police",
+    "Crime",
+    "Courts",
+    "Foleshill",
+    "Premium"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "2d7e636405f3",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/brother-spared-jail-after-headbutting-34983724",
+   "source": "CoventryLive",
+   "title": "Brother spared jail after headbutting sister in drunken row at family home",
+   "published": "2026-12-06T05:00:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
