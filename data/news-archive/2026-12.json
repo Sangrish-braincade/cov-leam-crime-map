@@ -595,6 +595,89 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "1c079055184e",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/robbery-appeal-after-jewellery-stolen-35017512",
+   "source": "CoventryLive",
+   "title": "Robbery appeal after jewellery stolen from woman in Coventry",
+   "published": "2026-12-06T10:12:16.000Z",
+   "category": "robbery",
+   "court": false,
+   "streets": [
+    {
+     "name": "Daventry Road",
+     "lat": 52.39417,
+     "lng": -1.50438,
+     "mentions": 2
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Daventry Road, Cheylesmore",
+    "lat": 52.39417,
+    "lng": -1.50438,
+    "precision": "street"
+   },
+   "tags": [
+    "West Midlands Police"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "c95eb99d8ef4",
+   "url": "https://www.coventrytelegraph.net/news/local-news/shoplifter-stole-alcohol-528-charlotte-35003103",
+   "source": "CoventryLive",
+   "title": "Shoplifter 'stole alcohol and £528 of Charlotte Tilbury gifts in £5,000 crime spree'",
+   "published": "2026-12-06T11:00:00.000Z",
+   "category": "shoplifting",
+   "court": true,
+   "streets": [
+    {
+     "name": "Crown Way",
+     "lat": 52.3027,
+     "lng": -1.51987,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Crown Way, Lillington",
+    "lat": 52.3027,
+    "lng": -1.51987,
+    "precision": "street"
+   },
+   "tags": [
+    "Leamington Spa",
+    "Crime",
+    "Warwickshire Police",
+    "Courts",
+    "Premium"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "a2a0357d808f",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-neighbourhood-crime-drops-39-34983739",
+   "source": "CoventryLive",
+   "title": "Coventry neighbourhood crime drops 39% but West Midlands shoplifting soars to 33,307 cases",
+   "published": "2026-12-06T11:00:00.000Z",
+   "category": "shoplifting",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [],
+   "police": {
+    "status": "unplaced"
+   }
   }
  ]
 }
