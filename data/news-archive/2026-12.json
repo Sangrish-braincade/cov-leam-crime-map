@@ -725,6 +725,195 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "01634ef0b99c",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-man-jailed-major-drugs-35004235",
+   "source": "CoventryLive",
+   "title": "Coventry man jailed for major drugs network as users flooded with messages saying 'Sisco on 24/7'",
+   "published": "2026-12-07T05:00:00.000Z",
+   "category": "drugs",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Warwickshire",
+    "Stratford-on-Avon",
+    "Crime",
+    "Courts",
+    "Drugs",
+    "Warwickshire Police",
+    "Premium"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "76304d9ae226",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/police-discover-huge-coventry-cannabis-34985884",
+   "source": "CoventryLive",
+   "title": "Police discover huge Coventry cannabis factory hidden above restaurant",
+   "published": "2026-12-07T05:45:00.000Z",
+   "category": "drugs",
+   "court": true,
+   "streets": [
+    {
+     "name": "Hipswell Highway",
+     "lat": 52.41065,
+     "lng": -1.45938,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Wyken",
+     "lat": 52.41839,
+     "lng": -1.4591
+    }
+   ],
+   "place": {
+    "label": "Hipswell Highway, Stoke Hill",
+    "lat": 52.41065,
+    "lng": -1.45938,
+    "precision": "street"
+   },
+   "tags": [
+    "Crime",
+    "Courts"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "28ff34abf67e",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/urgent-appeal-amid-rise-one-35020005",
+   "source": "CoventryLive",
+   "title": "Urgent appeal amid rise in one type of theft across Coventry",
+   "published": "2026-12-07T08:10:22.000Z",
+   "category": "other-theft",
+   "court": false,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Spon End",
+     "lat": 52.40691,
+     "lng": -1.52475
+    }
+   ],
+   "place": {
+    "label": "Spon End",
+    "lat": 52.40691,
+    "lng": -1.52475,
+    "precision": "area"
+   },
+   "tags": [
+    "Coventry",
+    "Coventry Police",
+    "West Midlands Police",
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "c501b1fe34bf",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-city-centre-stabbing-latest-35020445",
+   "source": "CoventryLive",
+   "title": "Coventry city centre stabbing latest as boy, 16, seriously injured",
+   "published": "2026-12-07T10:42:24.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Trinity Street",
+     "lat": 52.40972,
+     "lng": -1.50936,
+     "mentions": 3
+    },
+    {
+     "name": "Elizabeth Road",
+     "lat": 52.27955,
+     "lng": -1.53987,
+     "mentions": 2
+    }
+   ],
+   "areas": [
+    {
+     "name": "Coventry city centre",
+     "lat": 52.4081,
+     "lng": -1.5106
+    }
+   ],
+   "place": {
+    "label": "Trinity Street, Coventry",
+    "lat": 52.40972,
+    "lng": -1.50936,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry City Centre",
+    "Nuneaton",
+    "West Midlands Ambulance Service",
+    "Warwickshire",
+    "Courts",
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "8a5ec7a187cc",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/police-statement-after-man-left-35021572",
+   "source": "CoventryLive",
+   "title": "Police statement after man left seriously injured near Coventry pub",
+   "published": "2026-12-07T12:52:40.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Holbrook Lane",
+     "lat": 52.43837,
+     "lng": -1.50729,
+     "mentions": 2
+    }
+   ],
+   "areas": [
+    {
+     "name": "Holbrooks",
+     "lat": 52.44473,
+     "lng": -1.5113
+    }
+   ],
+   "place": {
+    "label": "Holbrook Lane, Holbrooks",
+    "lat": 52.43837,
+    "lng": -1.50729,
+    "precision": "street"
+   },
+   "tags": [
+    "Holbrooks",
+    "Coventry",
+    "Coventry Police",
+    "West Midlands Police",
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
