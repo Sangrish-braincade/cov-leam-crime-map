@@ -914,6 +914,174 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "a8bf980f8614",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/infamous-killer-coventry-knife-gang-35022837",
+   "source": "CoventryLive",
+   "title": "Infamous killer and Coventry knife gang among those locked up in November",
+   "published": "2026-12-08T05:00:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Hillmorton Road",
+     "lat": 52.43922,
+     "lng": -1.46552,
+     "mentions": 2
+    },
+    {
+     "name": "Sadler Road",
+     "lat": 52.43206,
+     "lng": -1.52479,
+     "mentions": 1
+    },
+    {
+     "name": "Buckley Road",
+     "lat": 52.29724,
+     "lng": -1.5165,
+     "mentions": 1
+    },
+    {
+     "name": "Irving Road",
+     "lat": 52.4036,
+     "lng": -1.49432,
+     "mentions": 1
+    },
+    {
+     "name": "Radford Road",
+     "lat": 52.42062,
+     "lng": -1.51905,
+     "mentions": 1
+    },
+    {
+     "name": "Jimmy Hill Way",
+     "lat": 52.43508,
+     "lng": -1.49262,
+     "mentions": 1
+    },
+    {
+     "name": "Hipswell Highway",
+     "lat": 52.41065,
+     "lng": -1.45938,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    },
+    {
+     "name": "Wyken",
+     "lat": 52.41839,
+     "lng": -1.4591
+    },
+    {
+     "name": "Radford",
+     "lat": 52.42997,
+     "lng": -1.51849
+    },
+    {
+     "name": "Coundon",
+     "lat": 52.42333,
+     "lng": -1.53408
+    },
+    {
+     "name": "Allesley",
+     "lat": 52.42374,
+     "lng": -1.56352
+    },
+    {
+     "name": "Hillfields",
+     "lat": 52.41396,
+     "lng": -1.50114
+    }
+   ],
+   "place": {
+    "label": "Hillmorton Road, Wood End",
+    "lat": 52.43922,
+    "lng": -1.46552,
+    "precision": "street"
+   },
+   "tags": [
+    "Crime",
+    "Courts",
+    "West Midlands Police",
+    "Warwickshire Police",
+    "Coventry Police",
+    "Premium"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "e85e7ef01bdb",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/gas-engineer-jailed-nine-years-35022285",
+   "source": "CoventryLive",
+   "title": "Gas engineer jailed for nine years after raping and sexually assaulting teenage girl",
+   "published": "2026-12-08T05:31:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Masters Road",
+     "lat": 52.27333,
+     "lng": -1.52628,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Masters Road, Whitnash",
+    "lat": 52.27333,
+    "lng": -1.52628,
+    "precision": "street"
+   },
+   "tags": [
+    "Courts"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "23b9a61d3d47",
+   "url": "https://www.coventrytelegraph.net/news/local-news/man-punched-several-times-warwickshire-35026897",
+   "source": "CoventryLive",
+   "title": "Man 'punched several times' in Warwickshire bar attack as police release CCTV",
+   "published": "2026-12-08T14:41:06.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Victoria Terrace",
+     "lat": 52.28625,
+     "lng": -1.53324,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Victoria Terrace, Leamington Spa",
+    "lat": 52.28625,
+    "lng": -1.53324,
+    "precision": "street"
+   },
+   "tags": [
+    "Warwickshire Police",
+    "Crime",
+    "Warwickshire",
+    "Leamington Spa"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
