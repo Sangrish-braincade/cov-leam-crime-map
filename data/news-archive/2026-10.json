@@ -90,7 +90,7 @@
      "2026-10",
      "2026-09"
     ],
-    "candidates": 5,
+    "candidates": 6,
     "nearest": [
      {
       "street": "Stoney Stanton Road",
@@ -115,6 +115,14 @@
       "month": "2026-09",
       "n": 2,
       "metres": 164
+     },
+     {
+      "street": "Aintree Close",
+      "lat": 52.419571,
+      "lng": -1.495505,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 187
      }
     ]
    }
@@ -479,47 +487,47 @@
      "2026-10",
      "2026-09"
     ],
-    "candidates": 50,
+    "candidates": 92,
     "nearest": [
      {
       "street": "Ironmonger Row",
       "lat": 52.409034,
       "lng": -1.510253,
-      "month": "2026-09",
-      "n": 19,
+      "month": "2026-10",
+      "n": 31,
       "metres": 0
      },
      {
       "street": "Cross Cheaping",
       "lat": 52.409152,
       "lng": -1.510472,
-      "month": "2026-09",
-      "n": 6,
+      "month": "2026-10",
+      "n": 8,
       "metres": 20
      },
      {
       "street": "Shopping Area",
       "lat": 52.408131,
       "lng": -1.509564,
-      "month": "2026-09",
-      "n": 2,
+      "month": "2026-10",
+      "n": 3,
       "metres": 110
+     },
+     {
+      "street": "Shopping Area",
+      "lat": 52.40806,
+      "lng": -1.509631,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 116
      },
      {
       "street": "Burges",
       "lat": 52.410124,
       "lng": -1.510799,
-      "month": "2026-09",
-      "n": 1,
+      "month": "2026-10",
+      "n": 3,
       "metres": 127
-     },
-     {
-      "street": "Supermarket",
-      "lat": 52.409882,
-      "lng": -1.508891,
-      "month": "2026-09",
-      "n": 8,
-      "metres": 132
      }
     ]
    }
@@ -600,8 +608,24 @@
      "2026-10",
      "2026-09"
     ],
-    "candidates": 6,
+    "candidates": 16,
     "nearest": [
+     {
+      "street": "Remembrance Road",
+      "lat": 52.388186,
+      "lng": -1.460701,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 0
+     },
+     {
+      "street": "Futures Walk",
+      "lat": 52.388165,
+      "lng": -1.462171,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 100
+     },
      {
       "street": "Salcombe Close",
       "lat": 52.38732,
@@ -614,8 +638,8 @@
       "street": "Soden Close",
       "lat": 52.389277,
       "lng": -1.461555,
-      "month": "2026-09",
-      "n": 1,
+      "month": "2026-10",
+      "n": 2,
       "metres": 134
      },
      {
@@ -625,22 +649,6 @@
       "month": "2026-09",
       "n": 1,
       "metres": 136
-     },
-     {
-      "street": "Lysander Street",
-      "lat": 52.388841,
-      "lng": -1.462486,
-      "month": "2026-09",
-      "n": 1,
-      "metres": 141
-     },
-     {
-      "street": "Parking Area",
-      "lat": 52.389014,
-      "lng": -1.462836,
-      "month": "2026-09",
-      "n": 1,
-      "metres": 171
      }
     ]
    }
@@ -814,7 +822,7 @@
     "Crime"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "no-match",
     "months": [
      "2026-10"
     ]
@@ -867,9 +875,20 @@
     "Crime"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Epsom Drive",
+      "lat": 52.386865,
+      "lng": -1.468887,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 90
+     }
     ]
    }
   },
@@ -946,9 +965,20 @@
     "Wyken"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Hipswell Highway",
+      "lat": 52.410655,
+      "lng": -1.459383,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 1
+     }
     ]
    }
   },
@@ -981,9 +1011,36 @@
     "Nuneaton"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 3,
+    "nearest": [
+     {
+      "street": "Treviscoe Close",
+      "lat": 52.46482,
+      "lng": -1.481359,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 169
+     },
+     {
+      "street": "Hayes Lane",
+      "lat": 52.468478,
+      "lng": -1.485305,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 635
+     },
+     {
+      "street": "Waterside",
+      "lat": 52.458358,
+      "lng": -1.469484,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 972
+     }
     ]
    }
   },
@@ -1023,9 +1080,20 @@
     "Courts"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Hipswell Highway",
+      "lat": 52.410655,
+      "lng": -1.459383,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 1
+     }
     ]
    }
   },
@@ -1229,9 +1297,20 @@
     "Coventry Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Epsom Drive",
+      "lat": 52.386865,
+      "lng": -1.468887,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 90
+     }
     ]
    }
   },
@@ -1263,9 +1342,52 @@
     "Spon End"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 134,
+    "nearest": [
+     {
+      "street": "Sovereign Row",
+      "lat": 52.407328,
+      "lng": -1.526295,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 115
+     },
+     {
+      "street": "Sherbourne Street",
+      "lat": 52.408145,
+      "lng": -1.523669,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 155
+     },
+     {
+      "street": "Vincent Street",
+      "lat": 52.406249,
+      "lng": -1.521867,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 209
+     },
+     {
+      "street": "Doe Bank Lane",
+      "lat": 52.409105,
+      "lng": -1.525467,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 248
+     },
+     {
+      "street": "Brunswick Road",
+      "lat": 52.404629,
+      "lng": -1.52356,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 266
+     }
     ]
    }
   },
@@ -1316,7 +1438,7 @@
     "Foleshill"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "no-match",
     "months": [
      "2026-10"
     ]
@@ -1359,7 +1481,7 @@
     "Keresley"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "no-match",
     "months": [
      "2026-10"
     ]
@@ -1424,9 +1546,52 @@
     "West Midlands Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 42,
+    "nearest": [
+     {
+      "street": "Ironmonger Row",
+      "lat": 52.409034,
+      "lng": -1.510253,
+      "month": "2026-10",
+      "n": 12,
+      "metres": 0
+     },
+     {
+      "street": "Cross Cheaping",
+      "lat": 52.409152,
+      "lng": -1.510472,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 20
+     },
+     {
+      "street": "Shopping Area",
+      "lat": 52.408131,
+      "lng": -1.509564,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 110
+     },
+     {
+      "street": "Shopping Area",
+      "lat": 52.40806,
+      "lng": -1.509631,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 116
+     },
+     {
+      "street": "Burges",
+      "lat": 52.410124,
+      "lng": -1.510799,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 127
+     }
     ]
    }
   },
@@ -1523,7 +1688,7 @@
     "Binley"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "no-match",
     "months": [
      "2026-10"
     ]
@@ -1565,9 +1730,44 @@
     "Hillfields"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 4,
+    "nearest": [
+     {
+      "street": "Wellington Street",
+      "lat": 52.413193,
+      "lng": -1.498768,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 72
+     },
+     {
+      "street": "Brook Close",
+      "lat": 52.412524,
+      "lng": -1.495762,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 176
+     },
+     {
+      "street": "Adderley Street",
+      "lat": 52.415165,
+      "lng": -1.495188,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 258
+     },
+     {
+      "street": "Hartlepool Road",
+      "lat": 52.415537,
+      "lng": -1.500242,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 280
+     }
     ]
    }
   },
@@ -1709,7 +1909,7 @@
     "Crime"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "no-match",
     "months": [
      "2026-10"
     ]
@@ -1806,9 +2006,52 @@
     "Coventry Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 17,
+    "nearest": [
+     {
+      "street": "Shopping Area",
+      "lat": 52.408423,
+      "lng": -1.514831,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 120
+     },
+     {
+      "street": "Shopping Area",
+      "lat": 52.409446,
+      "lng": -1.512144,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 125
+     },
+     {
+      "street": "Parking Area",
+      "lat": 52.409482,
+      "lng": -1.5121,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 128
+     },
+     {
+      "street": "Shopping Area",
+      "lat": 52.408539,
+      "lng": -1.512448,
+      "month": "2026-10",
+      "n": 3,
+      "metres": 139
+     },
+     {
+      "street": "Chapel Street",
+      "lat": 52.410797,
+      "lng": -1.512615,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 183
+     }
     ]
    }
   },
@@ -1875,9 +2118,52 @@
     "Longford"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 7,
+    "nearest": [
+     {
+      "street": "Wilson's Lane",
+      "lat": 52.456688,
+      "lng": -1.490461,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 577
+     },
+     {
+      "street": "Stonebrook Way",
+      "lat": 52.445827,
+      "lng": -1.490233,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 653
+     },
+     {
+      "street": "Cheadle Close",
+      "lat": 52.449383,
+      "lng": -1.479083,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 687
+     },
+     {
+      "street": "St Thomas' Road",
+      "lat": 52.444479,
+      "lng": -1.486246,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 808
+     },
+     {
+      "street": "Windmill Road",
+      "lat": 52.444523,
+      "lng": -1.481994,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 904
+     }
     ]
    }
   },
@@ -1922,7 +2208,7 @@
     "West Midlands Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "no-match",
     "months": [
      "2026-10"
     ]
@@ -2113,9 +2399,52 @@
     "West Midlands Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 6,
+    "nearest": [
+     {
+      "street": "Burges",
+      "lat": 52.410124,
+      "lng": -1.510799,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 225
+     },
+     {
+      "street": "Parking Area",
+      "lat": 52.410036,
+      "lng": -1.502715,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 576
+     },
+     {
+      "street": "Upper Hill Street",
+      "lat": 52.410958,
+      "lng": -1.519023,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 653
+     },
+     {
+      "street": "Nightclub",
+      "lat": 52.413114,
+      "lng": -1.50343,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 739
+     },
+     {
+      "street": "Chester Street",
+      "lat": 52.411333,
+      "lng": -1.522812,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 902
+     }
     ]
    }
   },
@@ -2204,9 +2533,52 @@
     "Coventry Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 10,
+    "nearest": [
+     {
+      "street": "Remembrance Road",
+      "lat": 52.388186,
+      "lng": -1.460701,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 0
+     },
+     {
+      "street": "Futures Walk",
+      "lat": 52.388165,
+      "lng": -1.462171,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 100
+     },
+     {
+      "street": "Soden Close",
+      "lat": 52.389277,
+      "lng": -1.461555,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 134
+     },
+     {
+      "street": "Lysander Street",
+      "lat": 52.388841,
+      "lng": -1.462486,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 141
+     },
+     {
+      "street": "St Jude's Crescent",
+      "lat": 52.390037,
+      "lng": -1.45868,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 247
+     }
     ]
    }
   },
@@ -2239,9 +2611,52 @@
     "Leamington Spa"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 86,
+    "nearest": [
+     {
+      "street": "Bedford Place",
+      "lat": 52.288309,
+      "lng": -1.53595,
+      "month": "2026-10",
+      "n": 5,
+      "metres": 55
+     },
+     {
+      "street": "Augusta Place",
+      "lat": 52.289413,
+      "lng": -1.537771,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 202
+     },
+     {
+      "street": "Bedford Street",
+      "lat": 52.290226,
+      "lng": -1.536546,
+      "month": "2026-10",
+      "n": 7,
+      "metres": 212
+     },
+     {
+      "street": "Spencer Yard",
+      "lat": 52.286133,
+      "lng": -1.533686,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 282
+     },
+     {
+      "street": "Victoria Terrace",
+      "lat": 52.286248,
+      "lng": -1.533245,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 283
+     }
     ]
    }
   },
@@ -2273,7 +2688,7 @@
     "Courts"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "no-match",
     "months": [
      "2026-10"
     ]
@@ -2315,9 +2730,52 @@
     "Crime"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 16,
+    "nearest": [
+     {
+      "street": "Parking Area",
+      "lat": 52.291475,
+      "lng": -1.534026,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 133
+     },
+     {
+      "street": "Clarendon Avenue",
+      "lat": 52.29369,
+      "lng": -1.534912,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 136
+     },
+     {
+      "street": "Kenilworth Street",
+      "lat": 52.291289,
+      "lng": -1.532547,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 176
+     },
+     {
+      "street": "Warwick Street",
+      "lat": 52.291899,
+      "lng": -1.536851,
+      "month": "2026-10",
+      "n": 10,
+      "metres": 223
+     },
+     {
+      "street": "Windsor Place",
+      "lat": 52.291254,
+      "lng": -1.537327,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 286
+     }
     ]
    }
   },
@@ -2425,9 +2883,20 @@
     "West Midlands Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Beaumont Crescent",
+      "lat": 52.414172,
+      "lng": -1.529103,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 156
+     }
     ]
    }
   },
@@ -2455,9 +2924,52 @@
    },
    "tags": [],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 51,
+    "nearest": [
+     {
+      "street": "Supermarket",
+      "lat": 52.430421,
+      "lng": -1.518242,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 53
+     },
+     {
+      "street": "Treherne Road",
+      "lat": 52.431407,
+      "lng": -1.520403,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 206
+     },
+     {
+      "street": "Petrol Station",
+      "lat": 52.43167,
+      "lng": -1.516694,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 225
+     },
+     {
+      "street": "Links Road",
+      "lat": 52.431268,
+      "lng": -1.521596,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 255
+     },
+     {
+      "street": "Whaley's Croft",
+      "lat": 52.430534,
+      "lng": -1.522369,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 270
+     }
     ]
    }
   },
@@ -2520,9 +3032,20 @@
    },
    "tags": [],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Nightclub",
+      "lat": 52.413114,
+      "lng": -1.50343,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 62
+     }
     ]
    }
   },
@@ -2557,9 +3080,20 @@
     "Coventry City Centre"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Nightclub",
+      "lat": 52.413114,
+      "lng": -1.50343,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 62
+     }
     ]
    }
   },
@@ -2591,9 +3125,20 @@
     "West Midlands Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Nightclub",
+      "lat": 52.413114,
+      "lng": -1.50343,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 62
+     }
     ]
    }
   },
@@ -2621,9 +3166,20 @@
    },
    "tags": [],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "West View Road",
+      "lat": 52.311234,
+      "lng": -1.511552,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 314
+     }
     ]
    }
   },
@@ -2769,9 +3325,20 @@
     "Coventry Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Gibbons Close",
+      "lat": 52.408131,
+      "lng": -1.579369,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 681
+     }
     ]
    }
   },
@@ -2879,9 +3446,52 @@
     "Crime"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 31,
+    "nearest": [
+     {
+      "street": "Tom Mann Close",
+      "lat": 52.451809,
+      "lng": -1.487074,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 102
+     },
+     {
+      "street": "Grindle Road",
+      "lat": 52.451122,
+      "lng": -1.490304,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 132
+     },
+     {
+      "street": "Lady Lane",
+      "lat": 52.450775,
+      "lng": -1.486997,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 140
+     },
+     {
+      "street": "The Croft",
+      "lat": 52.449869,
+      "lng": -1.487346,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 211
+     },
+     {
+      "street": "Cope Arnolds Close",
+      "lat": 52.452648,
+      "lng": -1.491714,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 244
+     }
     ]
    }
   },
@@ -2959,9 +3569,20 @@
     "Tile Hill"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Gibbons Close",
+      "lat": 52.408131,
+      "lng": -1.579369,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 681
+     }
     ]
    }
   },
@@ -3001,9 +3622,20 @@
     "Willenhall"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 1,
+    "nearest": [
+     {
+      "street": "Meadfoot Road",
+      "lat": 52.388563,
+      "lng": -1.456773,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 269
+     }
     ]
    }
   },
@@ -3072,9 +3704,52 @@
     "Coventry Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 88,
+    "nearest": [
+     {
+      "street": "Pinner's Croft",
+      "lat": 52.419101,
+      "lng": -1.484483,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 240
+     },
+     {
+      "street": "Ox Close",
+      "lat": 52.422728,
+      "lng": -1.481308,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 326
+     },
+     {
+      "street": "Eric Grey Close",
+      "lat": 52.420234,
+      "lng": -1.480426,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 354
+     },
+     {
+      "street": "Mulliner Street",
+      "lat": 52.421395,
+      "lng": -1.491073,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 384
+     },
+     {
+      "street": "Barrie Way",
+      "lat": 52.422705,
+      "lng": -1.480147,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 394
+     }
     ]
    }
   },
@@ -3119,9 +3794,52 @@
     "Coventry City History"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 15,
+    "nearest": [
+     {
+      "street": "John Brooks Gardens",
+      "lat": 52.440966,
+      "lng": -1.50141,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 70
+     },
+     {
+      "street": "Compton Road",
+      "lat": 52.442695,
+      "lng": -1.502274,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 141
+     },
+     {
+      "street": "Cossington Road",
+      "lat": 52.442855,
+      "lng": -1.499609,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 179
+     },
+     {
+      "street": "Stadium Close",
+      "lat": 52.44323,
+      "lng": -1.501223,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 182
+     },
+     {
+      "street": "Bartlett Close",
+      "lat": 52.441284,
+      "lng": -1.498038,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 220
+     }
     ]
    }
   },
@@ -3161,9 +3879,28 @@
     "Coventry Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 2,
+    "nearest": [
+     {
+      "street": "Morey Street",
+      "lat": 52.427705,
+      "lng": -1.494957,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 168
+     },
+     {
+      "street": "Foleshill Road",
+      "lat": 52.428067,
+      "lng": -1.499703,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 227
+     }
     ]
    }
   },
@@ -3266,9 +4003,28 @@
     "Coventry Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 3,
+    "nearest": [
+     {
+      "street": "Lilacvale Way",
+      "lat": 52.385297,
+      "lng": -1.547849,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 108
+     },
+     {
+      "street": "Pershore Place",
+      "lat": 52.388305,
+      "lng": -1.544674,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 291
+     }
     ]
    }
   },
@@ -3324,9 +4080,44 @@
     "Coventry Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 4,
+    "nearest": [
+     {
+      "street": "Wellington Street",
+      "lat": 52.413193,
+      "lng": -1.498768,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 72
+     },
+     {
+      "street": "Brook Close",
+      "lat": 52.412524,
+      "lng": -1.495762,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 176
+     },
+     {
+      "street": "Adderley Street",
+      "lat": 52.415165,
+      "lng": -1.495188,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 258
+     },
+     {
+      "street": "Hartlepool Road",
+      "lat": 52.415537,
+      "lng": -1.500242,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 280
+     }
     ]
    }
   },
@@ -3416,7 +4207,7 @@
     "Rugby"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "no-match",
     "months": [
      "2026-10"
     ]
@@ -3500,9 +4291,28 @@
     "Coventry Police"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-10"
+    ],
+    "candidates": 2,
+    "nearest": [
+     {
+      "street": "Petrol Station",
+      "lat": 52.415364,
+      "lng": -1.493377,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 269
+     },
+     {
+      "street": "Freehold Street",
+      "lat": 52.416323,
+      "lng": -1.492822,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 273
+     }
     ]
    }
   },

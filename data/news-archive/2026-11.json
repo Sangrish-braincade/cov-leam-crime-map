@@ -125,10 +125,29 @@
     "Crime"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-11",
      "2026-10"
+    ],
+    "candidates": 2,
+    "nearest": [
+     {
+      "street": "Lymore Croft",
+      "lat": 52.432984,
+      "lng": -1.439401,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 156
+     },
+     {
+      "street": "Boyd Close",
+      "lat": 52.432188,
+      "lng": -1.442294,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 242
+     }
     ]
    }
   },
@@ -235,10 +254,53 @@
     "Crime"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-11",
      "2026-10"
+    ],
+    "candidates": 234,
+    "nearest": [
+     {
+      "street": "Shopping Area",
+      "lat": 52.40806,
+      "lng": -1.509631,
+      "month": "2026-10",
+      "n": 4,
+      "metres": 66
+     },
+     {
+      "street": "Shopping Area",
+      "lat": 52.408131,
+      "lng": -1.509564,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 70
+     },
+     {
+      "street": "Trinity Lane",
+      "lat": 52.408581,
+      "lng": -1.509464,
+      "month": "2026-10",
+      "n": 9,
+      "metres": 94
+     },
+     {
+      "street": "Ironmonger Row",
+      "lat": 52.409034,
+      "lng": -1.510253,
+      "month": "2026-10",
+      "n": 3,
+      "metres": 106
+     },
+     {
+      "street": "Shopping Area",
+      "lat": 52.408539,
+      "lng": -1.512448,
+      "month": "2026-10",
+      "n": 3,
+      "metres": 134
+     }
     ]
    }
   },
@@ -296,7 +358,7 @@
    },
    "tags": [],
    "police": {
-    "status": "unconfirmed",
+    "status": "no-match",
     "months": [
      "2026-11",
      "2026-10"
@@ -332,10 +394,53 @@
     "Premium"
    ],
    "police": {
-    "status": "unconfirmed",
+    "status": "matched",
     "months": [
      "2026-11",
      "2026-10"
+    ],
+    "candidates": 16,
+    "nearest": [
+     {
+      "street": "Skylark Street",
+      "lat": 52.394868,
+      "lng": -1.571074,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 79
+     },
+     {
+      "street": "Donegal Close",
+      "lat": 52.3946,
+      "lng": -1.571547,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 80
+     },
+     {
+      "street": "Penrose Close",
+      "lat": 52.39377,
+      "lng": -1.570805,
+      "month": "2026-10",
+      "n": 1,
+      "metres": 185
+     },
+     {
+      "street": "Alan Marcell Close",
+      "lat": 52.398735,
+      "lng": -1.574064,
+      "month": "2026-10",
+      "n": 2,
+      "metres": 410
+     },
+     {
+      "street": "Ryton Close",
+      "lat": 52.39511,
+      "lng": -1.565928,
+      "month": "2026-10",
+      "n": 6,
+      "metres": 416
+     }
     ]
    }
   },

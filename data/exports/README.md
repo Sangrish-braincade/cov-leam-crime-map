@@ -1,11 +1,11 @@
 # Research export: Coventry, Leamington, Warwick & Kenilworth crime panel
 
-police.uk street-level crime, 2023-08 to 2026-09, assigned to 2021 Lower Layer Super Output Areas (LSOAs).
+police.uk street-level crime, 2023-08 to 2026-10, assigned to 2021 Lower Layer Super Output Areas (LSOAs).
 Regenerate with `node scripts/export-panel.mjs`.
 
 ## Files
 
-**`panel_lsoa_month_category_outcome.csv`**: long format, one row per non-empty cell (85,334 rows).
+**`panel_lsoa_month_category_outcome.csv`**: long format, one row per non-empty cell (87,679 rows).
 
 | column | meaning |
 |---|---|
@@ -21,8 +21,8 @@ Cells with zero crimes are omitted: treat a missing combination as 0.
 
 ## Coverage
 
-- 168,700 crimes; 168,700 fall inside an LSOA in the lookup, 0 fall outside it (edge of the box).
-- 5,586 distinct police.uk locations, each assigned to an LSOA by point-in-polygon on the full-resolution boundaries.
+- 173,238 crimes; 173,238 fall inside an LSOA in the lookup, 0 fall outside it (edge of the box).
+- 5,592 distinct police.uk locations, each assigned to an LSOA by point-in-polygon on the full-resolution boundaries.
 
 ## Caveats for analysis
 

@@ -677,7 +677,7 @@
     "months": [
      "2026-09"
     ],
-    "candidates": 19,
+    "candidates": 20,
     "nearest": [
      {
       "street": "Gosford Street",
@@ -708,7 +708,7 @@
       "lat": 52.405453,
       "lng": -1.503031,
       "month": "2026-09",
-      "n": 2,
+      "n": 3,
       "metres": 169
      },
      {
@@ -2184,7 +2184,7 @@
     "months": [
      "2026-09"
     ],
-    "candidates": 232,
+    "candidates": 233,
     "nearest": [
      {
       "street": "Shopping Area",
