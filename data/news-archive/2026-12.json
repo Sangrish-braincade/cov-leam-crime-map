@@ -1082,6 +1082,99 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "70f0634a10d1",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-man-charged-after-dad-35028226",
+   "source": "CoventryLive",
+   "title": "Coventry man charged after dad killed and three injured in Wyken crash",
+   "published": "2026-12-08T19:22:38.000Z",
+   "category": "other-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Wyken Croft",
+     "lat": 52.4246,
+     "lng": -1.46261,
+     "mentions": 2
+    },
+    {
+     "name": "Hermes Crescent",
+     "lat": 52.42646,
+     "lng": -1.45846,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Wyken",
+     "lat": 52.41839,
+     "lng": -1.4591
+    }
+   ],
+   "place": {
+    "label": "Wyken Croft, Manor Farm Estate",
+    "lat": 52.4246,
+    "lng": -1.46261,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "Coventry Police",
+    "West Midlands Police",
+    "Wyken",
+    "West Midlands Ambulance Service"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "de9aaf3cff71",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/cctv-hunt-man-dog-after-35028474",
+   "source": "CoventryLive",
+   "title": "CCTV hunt for man with dog after arson attack in Coventry",
+   "published": "2026-12-08T19:25:42.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Kingfield Road",
+     "lat": 52.42618,
+     "lng": -1.50746,
+     "mentions": 2
+    }
+   ],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    }
+   ],
+   "place": {
+    "label": "Kingfield Road, Daimler Green",
+    "lat": 52.42618,
+    "lng": -1.50746,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "West Midlands Police",
+    "Coventry Police",
+    "Foleshill",
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
