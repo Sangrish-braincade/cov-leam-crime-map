@@ -1175,6 +1175,108 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "fa629f1ec335",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/inside-cannabis-den-coventry-house-35029615",
+   "source": "CoventryLive",
+   "title": "Inside cannabis den Coventry house after gangs team raid",
+   "published": "2026-12-09T07:14:23.000Z",
+   "category": "drugs",
+   "court": false,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Walsgrave",
+     "lat": 52.42776,
+     "lng": -1.44159
+    }
+   ],
+   "place": {
+    "label": "Walsgrave",
+    "lat": 52.42776,
+    "lng": -1.44159,
+    "precision": "area"
+   },
+   "tags": [
+    "Coventry",
+    "Coventry Police",
+    "West Midlands Police",
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "ea9d4fe17e26",
+   "url": "https://www.bbc.co.uk/news/articles/c6782kkdrkjlo",
+   "source": "BBC News",
+   "title": "Woman killed by husband two days after abuse inquiry closed",
+   "published": "2026-12-09T13:10:53.320Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Caludon Road",
+     "lat": 52.41338,
+     "lng": -1.48574,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Caludon Road, Ball Hill",
+    "lat": 52.41338,
+    "lng": -1.48574,
+    "precision": "street"
+   },
+   "tags": [],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "60b880eb1a89",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/police-admit-failings-after-woman-35032446",
+   "source": "CoventryLive",
+   "title": "Police admit failings after woman killed by husband in Coventry",
+   "published": "2026-12-09T14:21:16.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Caludon Road",
+     "lat": 52.41338,
+     "lng": -1.48574,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Caludon Road, Ball Hill",
+    "lat": 52.41338,
+    "lng": -1.48574,
+    "precision": "street"
+   },
+   "tags": [
+    "West Midlands Police",
+    "Crime",
+    "Coventry Police",
+    "Stoke"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
