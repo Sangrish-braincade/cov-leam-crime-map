@@ -1295,6 +1295,76 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "9ed3d1fd4358",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/police-issue-update-coventry-city-35034862",
+   "source": "CoventryLive",
+   "title": "Police issue update on Coventry city centre car park ban",
+   "published": "2026-12-10T07:48:24.000Z",
+   "category": "drugs",
+   "court": false,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Coventry city centre",
+     "lat": 52.4081,
+     "lng": -1.5106
+    }
+   ],
+   "place": {
+    "label": "Coventry city centre",
+    "lat": 52.4081,
+    "lng": -1.5106,
+    "precision": "area"
+   },
+   "tags": [
+    "Coventry",
+    "Belgrade Plaza",
+    "Coventry City Centre",
+    "Coventry Police",
+    "West Midlands Police"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "925b4a6bcad2",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/police-failed-act-man-poured-35036338",
+   "source": "CoventryLive",
+   "title": "Police failed to act when a man poured petrol over his wife - three months later she was dead",
+   "published": "2026-12-10T12:02:46.000Z",
+   "category": "other-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Caludon Road",
+     "lat": 52.41338,
+     "lng": -1.48574,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Caludon Road, Ball Hill",
+    "lat": 52.41338,
+    "lng": -1.48574,
+    "precision": "street"
+   },
+   "tags": [
+    "West Midlands Police",
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
