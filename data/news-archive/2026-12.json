@@ -1277,6 +1277,24 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "2796c38805ac",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/johnny-robbins-daughter-tells-kidnapping-35025663",
+   "source": "CoventryLive",
+   "title": "Johnny Robbins: daughter tells kidnapping gang 'you took my entire childhood'",
+   "published": "2026-12-10T05:35:00.000Z",
+   "category": "robbery",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Crime"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
