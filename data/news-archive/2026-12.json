@@ -1365,6 +1365,156 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "96cfc5e06df5",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/wheel-trims-tyre-caps-stolen-35046399",
+   "source": "CoventryLive",
+   "title": "Wheel trims and tyre caps stolen from vehicles in Coventry",
+   "published": "2026-12-12T12:08:14.000Z",
+   "category": "other-theft",
+   "court": false,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Radford",
+     "lat": 52.42997,
+     "lng": -1.51849
+    },
+    {
+     "name": "Keresley",
+     "lat": 52.45005,
+     "lng": -1.53453
+    }
+   ],
+   "place": {
+    "label": "Radford",
+    "lat": 52.42997,
+    "lng": -1.51849,
+    "precision": "area"
+   },
+   "tags": [
+    "Coventry",
+    "Radford",
+    "Keresley",
+    "Coventry Police",
+    "West Midlands Police",
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "4acf656d7ec7",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/drug-supply-dispute-led-coventry-35025936",
+   "source": "CoventryLive",
+   "title": "The drug supply dispute that led to Coventry student Michael Ababio's murder",
+   "published": "2026-12-12T13:18:00.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Broad Street",
+     "lat": 52.42685,
+     "lng": -1.49701,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Broad Street, Edgwick",
+    "lat": 52.42685,
+    "lng": -1.49701,
+    "precision": "street"
+   },
+   "tags": [
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "3f96c84a57d5",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/arson-probe-launched-after-major-35047176",
+   "source": "CoventryLive",
+   "title": "Arson probe launched after major fire sees smoke billowing across Willenhall",
+   "published": "2026-12-12T17:14:33.000Z",
+   "category": "criminal-damage-arson",
+   "court": false,
+   "streets": [
+    {
+     "name": "Willenhall Lane",
+     "lat": 52.39352,
+     "lng": -1.44522,
+     "mentions": 2
+    }
+   ],
+   "areas": [
+    {
+     "name": "Willenhall",
+     "lat": 52.38627,
+     "lng": -1.46642
+    },
+    {
+     "name": "Binley",
+     "lat": 52.40016,
+     "lng": -1.44441
+    },
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    }
+   ],
+   "place": {
+    "label": "Willenhall Lane, Binley",
+    "lat": 52.39352,
+    "lng": -1.44522,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "West Midlands Police",
+    "Coventry Police",
+    "West Midlands Fire Service",
+    "Willenhall"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "0a26f7ec8d27",
+   "url": "https://www.coventrytelegraph.net/news/local-news/man-charged-four-more-burglaries-35047385",
+   "source": "CoventryLive",
+   "title": "Man charged with 'four more burglaries after breaching bail conditions'",
+   "published": "2026-12-12T17:16:32.000Z",
+   "category": "burglary",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Stratford-upon-Avon",
+    "Warwickshire",
+    "Crime",
+    "Warwickshire Police"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
