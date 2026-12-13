@@ -1515,6 +1515,24 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "5809ab846f00",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/leamington-spa-shoplifter-who-stole-35025988",
+   "source": "CoventryLive",
+   "title": "Leamington Spa shoplifter who stole £5,000 of luxury goods jailed",
+   "published": "2026-12-13T06:00:00.000Z",
+   "category": "shoplifting",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Crime"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
