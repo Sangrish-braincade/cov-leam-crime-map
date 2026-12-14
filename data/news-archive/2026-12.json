@@ -1689,6 +1689,107 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "b3c0ccaa8636",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/urgent-warning-issued-over-thieves-35051152",
+   "source": "CoventryLive",
+   "title": "Urgent warning issued over thieves prowling Coventry for 'a quick win'",
+   "published": "2026-12-14T07:54:54.000Z",
+   "category": "other-theft",
+   "court": false,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Wyken",
+     "lat": 52.41839,
+     "lng": -1.4591
+    }
+   ],
+   "place": {
+    "label": "Wyken",
+    "lat": 52.41839,
+    "lng": -1.4591,
+    "precision": "area"
+   },
+   "tags": [
+    "Coventry",
+    "Coventry Police",
+    "West Midlands Police"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "10d993b56a98",
+   "url": "https://www.coventrytelegraph.net/news/local-news/audi-driver-admits-killing-two-35053696",
+   "source": "CoventryLive",
+   "title": "Audi driver admits killing two in head-on crash near Nuneaton",
+   "published": "2026-12-14T14:27:38.000Z",
+   "category": "other-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Spencer Street",
+     "lat": 52.28573,
+     "lng": -1.53353,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Spencer Street, Leamington Spa",
+    "lat": 52.28573,
+    "lng": -1.53353,
+    "precision": "street"
+   },
+   "tags": [
+    "Nuneaton",
+    "Hinckley",
+    "Courts"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "defcb184a8ec",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/face-coventry-cocaine-dealer-who-35053258",
+   "source": "CoventryLive",
+   "title": "Face of Coventry cocaine dealer who received messages saying: 'Can you drop me off a hit?'",
+   "published": "2026-12-14T14:35:25.000Z",
+   "category": "drugs",
+   "court": true,
+   "streets": [
+    {
+     "name": "Avon Street",
+     "lat": 52.41763,
+     "lng": -1.47471,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Avon Street, Upper Stoke",
+    "lat": 52.41763,
+    "lng": -1.47471,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "West Midlands Police",
+    "Coventry Police",
+    "Courts",
+    "Drugs"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
