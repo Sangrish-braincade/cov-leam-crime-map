@@ -1533,6 +1533,162 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "a651d274cec9",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/two-men-teenage-boy-charged-35049150",
+   "source": "CoventryLive",
+   "title": "Two men and teenage boy charged after spate of incidents in Coventry",
+   "published": "2026-12-13T11:29:23.000Z",
+   "category": "other-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Daventry Road",
+     "lat": 52.39417,
+     "lng": -1.50438,
+     "mentions": 1
+    },
+    {
+     "name": "Whitley Village",
+     "lat": 52.39337,
+     "lng": -1.49358,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Cheylesmore",
+     "lat": 52.39364,
+     "lng": -1.50402
+    }
+   ],
+   "place": {
+    "label": "Daventry Road, Cheylesmore",
+    "lat": 52.39417,
+    "lng": -1.50438,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "West Midlands Police",
+    "Coventry Police"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "8cf7e0ba7e05",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/tools-food-tvs-stolen-two-35049553",
+   "source": "CoventryLive",
+   "title": "Tools, food and TVs stolen in two Coventry business break-ins",
+   "published": "2026-12-13T13:26:25.000Z",
+   "category": "other-theft",
+   "court": false,
+   "streets": [
+    {
+     "name": "Longford Road",
+     "lat": 52.45333,
+     "lng": -1.48519,
+     "mentions": 3
+    },
+    {
+     "name": "Bedworth Road",
+     "lat": 52.45523,
+     "lng": -1.48487,
+     "mentions": 2
+    },
+    {
+     "name": "Blackburn Road",
+     "lat": 52.447,
+     "lng": -1.48881,
+     "mentions": 1
+    },
+    {
+     "name": "Wigston Road",
+     "lat": 52.43434,
+     "lng": -1.44364,
+     "mentions": 1
+    },
+    {
+     "name": "Frankwell Drive",
+     "lat": 52.43659,
+     "lng": -1.4548,
+     "mentions": 1
+    },
+    {
+     "name": "Holyhead Road",
+     "lat": 52.41575,
+     "lng": -1.53661,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Longford",
+     "lat": 52.45162,
+     "lng": -1.48854
+    }
+   ],
+   "place": {
+    "label": "Longford Road, Longford",
+    "lat": 52.45333,
+    "lng": -1.48519,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Longford",
+    "Coventry Police",
+    "West Midlands Police"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "2e115ccbdcc7",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/how-michael-ababios-killers-fled-35025967",
+   "source": "CoventryLive",
+   "title": "How Michael Ababio's killers fled Coventry to avoid capture after Foleshill stabbing",
+   "published": "2026-12-13T19:19:00.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Holmsdale Road",
+     "lat": 52.42826,
+     "lng": -1.49776,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    }
+   ],
+   "place": {
+    "label": "Holmsdale Road, Edgwick",
+    "lat": 52.42826,
+    "lng": -1.49776,
+    "precision": "street"
+   },
+   "tags": [
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
