@@ -1790,6 +1790,57 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "6a065c4b084c",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/latest-criminals-locked-up-coventry-35026301",
+   "source": "CoventryLive",
+   "title": "Latest criminals locked up in Coventry and Warwickshire - full list",
+   "published": "2026-12-15T11:05:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Radford Road",
+     "lat": 52.42062,
+     "lng": -1.51905,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Foleshill",
+     "lat": 52.43357,
+     "lng": -1.49447
+    },
+    {
+     "name": "Radford",
+     "lat": 52.42997,
+     "lng": -1.51849
+    },
+    {
+     "name": "Wyken",
+     "lat": 52.41839,
+     "lng": -1.4591
+    },
+    {
+     "name": "Hillfields",
+     "lat": 52.41396,
+     "lng": -1.50114
+    }
+   ],
+   "place": {
+    "label": "Radford Road, Daimler Green",
+    "lat": 52.42062,
+    "lng": -1.51905,
+    "precision": "street"
+   },
+   "tags": [
+    "Crime"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
