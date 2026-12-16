@@ -1900,6 +1900,37 @@
    "police": {
     "status": "unplaced"
    }
+  },
+  {
+   "id": "a3ff4cc7700c",
+   "url": "https://www.bbc.co.uk/news/articles/cmedq3dx6qz0o",
+   "source": "BBC News",
+   "title": "Man sought after woman reports rape in Nuneaton alley",
+   "published": "2026-12-16T20:25:41.031Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Villiers Street",
+     "lat": 52.41098,
+     "lng": -1.48487,
+     "mentions": 2
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Villiers Street, Ball Hill",
+    "lat": 52.41098,
+    "lng": -1.48487,
+    "precision": "street"
+   },
+   "tags": [],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
