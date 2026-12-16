@@ -1841,6 +1841,47 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "eae6bf032889",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-police-make-three-immigration-35057301",
+   "source": "CoventryLive",
+   "title": "Coventry police make three immigration arrests in 'multi-agency' operation",
+   "published": "2026-12-15T12:49:02.000Z",
+   "category": "other-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "White Street",
+     "lat": 52.41215,
+     "lng": -1.50528,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Coventry city centre",
+     "lat": 52.4081,
+     "lng": -1.5106
+    }
+   ],
+   "place": {
+    "label": "White Street, Hillfields",
+    "lat": 52.41215,
+    "lng": -1.50528,
+    "precision": "street"
+   },
+   "tags": [
+    "West Midlands Police",
+    "Crime",
+    "Coventry City Centre"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
