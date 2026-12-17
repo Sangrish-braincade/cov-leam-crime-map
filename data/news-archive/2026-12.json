@@ -1931,6 +1931,45 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "b686ff57324c",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/brute-jailed-smashing-man-face-35044187",
+   "source": "CoventryLive",
+   "title": "Brute jailed for smashing man in the face with glass bottle in Coventry",
+   "published": "2026-12-17T05:02:00.000Z",
+   "category": "other-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Lower Ford Street",
+     "lat": 52.40953,
+     "lng": -1.50082,
+     "mentions": 1
+    },
+    {
+     "name": "Bramble Street",
+     "lat": 52.40664,
+     "lng": -1.49578,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Lower Ford Street, Hillfields",
+    "lat": 52.40953,
+    "lng": -1.50082,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "Courts",
+    "Premium"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
