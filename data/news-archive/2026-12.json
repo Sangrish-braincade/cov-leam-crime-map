@@ -1992,6 +1992,135 @@
    "police": {
     "status": "unplaced"
    }
+  },
+  {
+   "id": "af41334b37fb",
+   "url": "https://www.bbc.co.uk/news/articles/c60rkkepd7xzo",
+   "source": "BBC News",
+   "title": "Keaton Slater killer's sentence review rejected by Attorney General office",
+   "published": "2026-12-18T07:53:39.585Z",
+   "category": "other-crime",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [],
+   "police": {
+    "status": "unplaced"
+   }
+  },
+  {
+   "id": "861d38e2b18d",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/face-coventry-man-wanted-connection-35072491",
+   "source": "CoventryLive",
+   "title": "Face of Coventry man wanted in connection with shopping centre attack",
+   "published": "2026-12-18T10:09:33.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Allesley",
+     "lat": 52.42374,
+     "lng": -1.56352
+    }
+   ],
+   "place": {
+    "label": "Allesley",
+    "lat": 52.42374,
+    "lng": -1.56352,
+    "precision": "area"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "Coventry Police",
+    "West Midlands Police",
+    "Allesley",
+    "Gallagher Retail Park"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "032db318029d",
+   "url": "https://www.coventrytelegraph.net/news/local-news/brazen-drug-dealer-thought-away-35072493",
+   "source": "CoventryLive",
+   "title": "Brazen drug dealer thought he had got away with it before being caught again",
+   "published": "2026-12-18T11:34:34.000Z",
+   "category": "drugs",
+   "court": true,
+   "streets": [
+    {
+     "name": "Grosvenor Road",
+     "lat": 52.27642,
+     "lng": -1.52697,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Grosvenor Road, Sydenham",
+    "lat": 52.27642,
+    "lng": -1.52697,
+    "precision": "street"
+   },
+   "tags": [
+    "Rugby",
+    "Warwickshire",
+    "Warwickshire Police",
+    "Crime",
+    "Courts",
+    "Drugs"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "286de790ba8c",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/driver-who-killed-keaton-slater-35073897",
+   "source": "CoventryLive",
+   "title": "Driver who killed Keaton Slater in Coventry will not have sentenced increased",
+   "published": "2026-12-18T12:01:48.000Z",
+   "category": "other-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Radford Road",
+     "lat": 52.42062,
+     "lng": -1.51905,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Radford",
+     "lat": 52.42997,
+     "lng": -1.51849
+    }
+   ],
+   "place": {
+    "label": "Radford Road, Daimler Green",
+    "lat": 52.42062,
+    "lng": -1.51905,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "Radford",
+    "West Midlands Police",
+    "Coventry Police",
+    "Courts"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
