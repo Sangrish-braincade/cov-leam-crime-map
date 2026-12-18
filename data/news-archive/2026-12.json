@@ -2121,6 +2121,59 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "0973f7ab3464",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-teacher-sexual-relationship-pupil-35072494",
+   "source": "CoventryLive",
+   "title": "Coventry teacher had sexual relationship with pupil while working at Westwood Academy",
+   "published": "2026-12-18T14:58:03.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Exhall",
+     "lat": 52.4633,
+     "lng": -1.48132
+    }
+   ],
+   "place": {
+    "label": "Exhall",
+    "lat": 52.4633,
+    "lng": -1.48132,
+    "precision": "area"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "Exhall",
+    "Courts"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "f71bbe6502b2",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-man-jailed-supplying-33m-35075448",
+   "source": "CoventryLive",
+   "title": "Coventry man jailed for supplying £3.3m drugs gang with cocaine in major conspiracy",
+   "published": "2026-12-18T16:39:21.000Z",
+   "category": "drugs",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Coventry",
+    "Crime",
+    "Drugs",
+    "Courts"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
