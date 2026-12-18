@@ -1970,6 +1970,28 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "474c65f23525",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/went-out-warwickshire-police-officers-35067992",
+   "source": "CoventryLive",
+   "title": "I went out with Warwickshire Police officers and found out something few people realise",
+   "published": "2026-12-18T05:00:00.000Z",
+   "category": "shoplifting",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Warwickshire",
+    "Warwickshire Police",
+    "Leamington Spa",
+    "Crime",
+    "Premium"
+   ],
+   "police": {
+    "status": "unplaced"
+   }
   }
  ]
 }
