@@ -2228,6 +2228,91 @@
    "police": {
     "status": "unplaced"
    }
+  },
+  {
+   "id": "b0a6cb06f8bd",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/teenagers-risking-lives-scaffolding-police-35078599",
+   "source": "CoventryLive",
+   "title": "Teenagers 'risking lives' on scaffolding as police ask parents 'where are your kids?'",
+   "published": "2026-12-19T12:15:40.000Z",
+   "category": "anti-social-behaviour",
+   "court": false,
+   "streets": [
+    {
+     "name": "Warwick Road",
+     "lat": 52.33547,
+     "lng": -1.57306,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Abbey Fields",
+     "lat": 52.34494,
+     "lng": -1.58494
+    }
+   ],
+   "place": {
+    "label": "Warwick Road, St John's",
+    "lat": 52.33547,
+    "lng": -1.57306,
+    "precision": "street"
+   },
+   "tags": [
+    "Crime",
+    "Warwickshire Police",
+    "Warwickshire",
+    "Kenilworth",
+    "Leamington Spa",
+    "Parenting"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
+  },
+  {
+   "id": "f5674da5ebbf",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/burglars-target-home-cause-injury-35078650",
+   "source": "CoventryLive",
+   "title": "Burglars target home and cause injury in terrifying village incident",
+   "published": "2026-12-19T12:26:14.000Z",
+   "category": "burglary",
+   "court": false,
+   "streets": [
+    {
+     "name": "St Nicholas Road",
+     "lat": 52.2732,
+     "lng": -1.49542,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Radford Semele",
+     "lat": 52.27683,
+     "lng": -1.49571
+    }
+   ],
+   "place": {
+    "label": "St Nicholas Road, Radford Semele",
+    "lat": 52.2732,
+    "lng": -1.49542,
+    "precision": "street"
+   },
+   "tags": [
+    "Warwickshire",
+    "Warwickshire Police",
+    "Crime"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
