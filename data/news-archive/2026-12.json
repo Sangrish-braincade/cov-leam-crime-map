@@ -2313,6 +2313,22 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "bb7bf3201203",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4j4wmkygpo",
+   "source": "BBC News",
+   "title": "Dentist banned after sexually harassing colleagues at Christmas party",
+   "published": "2026-12-19T17:18:29.712Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [],
+   "police": {
+    "status": "unplaced"
+   }
   }
  ]
 }
