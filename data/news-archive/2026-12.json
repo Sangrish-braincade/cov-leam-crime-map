@@ -2174,6 +2174,40 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "2e0201cec94c",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-man-robbed-grindr-date-35052871",
+   "source": "CoventryLive",
+   "title": "Coventry man 'robbed Grindr date to hide secret sexual encounter from girlfriend'",
+   "published": "2026-12-19T05:05:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Luscombe Road",
+     "lat": 52.43037,
+     "lng": -1.45454,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Luscombe Road, Manor Farm Estate",
+    "lat": 52.43037,
+    "lng": -1.45454,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Courts",
+    "West Midlands Police",
+    "Coventry Police",
+    "Premium"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
