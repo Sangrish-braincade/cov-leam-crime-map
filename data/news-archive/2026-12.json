@@ -2208,6 +2208,26 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "2da97862ca9e",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/woman-racially-abused-cctv-appeal-35077814",
+   "source": "CoventryLive",
+   "title": "Woman 'racially abused' as CCTV appeal issued",
+   "published": "2026-12-19T08:24:24.000Z",
+   "category": "violent-crime",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Solihull",
+    "Crime",
+    "West Midlands Police"
+   ],
+   "police": {
+    "status": "unplaced"
+   }
   }
  ]
 }
