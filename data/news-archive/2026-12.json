@@ -2359,6 +2359,45 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "fd122f9ff510",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/tributes-coventry-police-officer-shot-35080912",
+   "source": "CoventryLive",
+   "title": "Tributes to Coventry police officer shot dead on duty in 1988 tragedy",
+   "published": "2026-12-20T12:00:00.000Z",
+   "category": "robbery",
+   "court": false,
+   "streets": [],
+   "areas": [
+    {
+     "name": "Tile Hill",
+     "lat": 52.40256,
+     "lng": -1.58357
+    },
+    {
+     "name": "Cannon Park",
+     "lat": 52.3859,
+     "lng": -1.54987
+    }
+   ],
+   "place": {
+    "label": "Tile Hill",
+    "lat": 52.40256,
+    "lng": -1.58357,
+    "precision": "area"
+   },
+   "tags": [
+    "West Midlands Police",
+    "Coventry Police",
+    "Tile Hill"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
