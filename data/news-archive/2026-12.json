@@ -2329,6 +2329,36 @@
    "police": {
     "status": "unplaced"
    }
+  },
+  {
+   "id": "91063e7a6872",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-cocaine-dealer-jailed-after-35052197",
+   "source": "CoventryLive",
+   "title": "Coventry cocaine dealer jailed after police find 128g block hidden in safe",
+   "published": "2026-12-20T05:10:00.000Z",
+   "category": "drugs",
+   "court": true,
+   "streets": [
+    {
+     "name": "Avon Street",
+     "lat": 52.41763,
+     "lng": -1.47471,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Avon Street, Upper Stoke",
+    "lat": 52.41763,
+    "lng": -1.47471,
+    "precision": "street"
+   },
+   "tags": [
+    "Crime"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
