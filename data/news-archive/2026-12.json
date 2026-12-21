@@ -2398,6 +2398,68 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "72f3f3816f98",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-man-spared-jail-after-35052302",
+   "source": "CoventryLive",
+   "title": "Coventry man spared jail after being found with 'hundreds of indecent images of children'",
+   "published": "2026-12-21T15:23:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Crime"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "bfbb8bbc1281",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/suspected-stolen-car-crashes-parked-35086322",
+   "source": "CoventryLive",
+   "title": "Suspected stolen car crashes into parked vehicles in Coventry as man arrested",
+   "published": "2026-12-21T15:36:17.000Z",
+   "category": "vehicle-crime",
+   "court": false,
+   "streets": [
+    {
+     "name": "Harnall Lane East",
+     "lat": 52.41587,
+     "lng": -1.49697,
+     "mentions": 2
+    }
+   ],
+   "areas": [
+    {
+     "name": "Hillfields",
+     "lat": 52.41396,
+     "lng": -1.50114
+    }
+   ],
+   "place": {
+    "label": "Harnall Lane East, Hillfields",
+    "lat": 52.41587,
+    "lng": -1.49697,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "West Midlands Police",
+    "Coventry Police",
+    "West Midlands Ambulance Service",
+    "Hillfields"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
