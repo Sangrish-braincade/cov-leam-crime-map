@@ -2460,6 +2460,70 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "39322b676e26",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-thug-dragged-ex-around-35083921",
+   "source": "CoventryLive",
+   "title": "Coventry thug dragged ex around by her hair and smashed man in the head at Britannia Hotel",
+   "published": "2026-12-22T05:00:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Crime",
+    "Courts",
+    "Coventry",
+    "Coventry City Centre",
+    "Premium"
+   ],
+   "police": {
+    "status": "court"
+   }
+  },
+  {
+   "id": "d44124b29f00",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/selfish-bmw-driver-jailed-after-35057350",
+   "source": "CoventryLive",
+   "title": "'Selfish' BMW driver jailed after Coventry hit-and-run left pedestrian seriously injured",
+   "published": "2026-12-22T11:01:15.000Z",
+   "category": "other-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Radford Road",
+     "lat": 52.42062,
+     "lng": -1.51905,
+     "mentions": 1
+    },
+    {
+     "name": "Beake Avenue",
+     "lat": 52.43501,
+     "lng": -1.5225,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Radford",
+     "lat": 52.42997,
+     "lng": -1.51849
+    }
+   ],
+   "place": {
+    "label": "Radford Road, Daimler Green",
+    "lat": 52.42062,
+    "lng": -1.51905,
+    "precision": "street"
+   },
+   "tags": [
+    "Crime"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
