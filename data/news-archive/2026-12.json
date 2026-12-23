@@ -2647,6 +2647,60 @@
    "police": {
     "status": "unplaced"
    }
+  },
+  {
+   "id": "18c71a81dda5",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-cctv-appeal-bus-theft-35097915",
+   "source": "CoventryLive",
+   "title": "Coventry CCTV appeal for 'bus theft gang as wallets and phones stolen'",
+   "published": "2026-12-23T16:03:39.000Z",
+   "category": "other-theft",
+   "court": false,
+   "streets": [
+    {
+     "name": "Rylston Avenue",
+     "lat": 52.43941,
+     "lng": -1.52557,
+     "mentions": 2
+    },
+    {
+     "name": "Radford Road",
+     "lat": 52.42062,
+     "lng": -1.51905,
+     "mentions": 2
+    },
+    {
+     "name": "Bennetts Road",
+     "lat": 52.45468,
+     "lng": -1.53311,
+     "mentions": 2
+    }
+   ],
+   "areas": [
+    {
+     "name": "Radford",
+     "lat": 52.42997,
+     "lng": -1.51849
+    }
+   ],
+   "place": {
+    "label": "Rylston Avenue, Whitmore Park",
+    "lat": 52.43941,
+    "lng": -1.52557,
+    "precision": "street"
+   },
+   "tags": [
+    "Coventry",
+    "Crime",
+    "West Midlands Police",
+    "Coventry Police"
+   ],
+   "police": {
+    "status": "unconfirmed",
+    "months": [
+     "2026-12"
+    ]
+   }
   }
  ]
 }
