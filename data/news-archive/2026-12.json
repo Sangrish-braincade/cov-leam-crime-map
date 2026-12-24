@@ -2701,6 +2701,60 @@
      "2026-12"
     ]
    }
+  },
+  {
+   "id": "489be6832592",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/coventry-criminals-santas-naughty-list-35091341",
+   "source": "CoventryLive",
+   "title": "The Coventry criminals on Santa's naughty list who have been jailed just before Christmas",
+   "published": "2026-12-24T06:00:00.000Z",
+   "category": "other-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Luscombe Road",
+     "lat": 52.43037,
+     "lng": -1.45454,
+     "mentions": 1
+    },
+    {
+     "name": "Wyley Road",
+     "lat": 52.42117,
+     "lng": -1.52219,
+     "mentions": 1
+    },
+    {
+     "name": "Grosvenor Road",
+     "lat": 52.27642,
+     "lng": -1.52697,
+     "mentions": 1
+    }
+   ],
+   "areas": [
+    {
+     "name": "Daimler Green",
+     "lat": 52.42424,
+     "lng": -1.51452
+    }
+   ],
+   "place": {
+    "label": "Luscombe Road, Manor Farm Estate",
+    "lat": 52.43037,
+    "lng": -1.45454,
+    "precision": "street"
+   },
+   "tags": [
+    "Crime",
+    "Courts",
+    "Christmas",
+    "West Midlands Police",
+    "Warwickshire Police",
+    "Coventry Police",
+    "Warwickshire"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
