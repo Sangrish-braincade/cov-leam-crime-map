@@ -2755,6 +2755,42 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "3cb0373a9f9e",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/man-jailed-glass-bottle-attack-35068196",
+   "source": "CoventryLive",
+   "title": "Man jailed for glass bottle attack on man in Coventry",
+   "published": "2026-12-24T14:27:00.000Z",
+   "category": "violent-crime",
+   "court": true,
+   "streets": [
+    {
+     "name": "Lower Ford Street",
+     "lat": 52.40953,
+     "lng": -1.50082,
+     "mentions": 1
+    },
+    {
+     "name": "Bramble Street",
+     "lat": 52.40664,
+     "lng": -1.49578,
+     "mentions": 1
+    }
+   ],
+   "areas": [],
+   "place": {
+    "label": "Lower Ford Street, Hillfields",
+    "lat": 52.40953,
+    "lng": -1.50082,
+    "precision": "street"
+   },
+   "tags": [
+    "Courts"
+   ],
+   "police": {
+    "status": "court"
+   }
   }
  ]
 }
