@@ -2811,6 +2811,24 @@
    "police": {
     "status": "unplaced"
    }
+  },
+  {
+   "id": "2950f7b2cdf3",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/warwickshire-police-plain-clothes-christmas-35078452",
+   "source": "CoventryLive",
+   "title": "Warwickshire Police plain-clothes Christmas shoplifting operation at The Shires Leamington",
+   "published": "2026-12-25T14:21:00.000Z",
+   "category": "shoplifting",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Warwickshire Police"
+   ],
+   "police": {
+    "status": "unplaced"
+   }
   }
  ]
 }
