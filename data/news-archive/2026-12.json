@@ -2791,6 +2791,26 @@
    "police": {
     "status": "court"
    }
+  },
+  {
+   "id": "5a618986752c",
+   "url": "https://www.coventrytelegraph.net/news/coventry-news/i-used-class-drugs-mask-35032860",
+   "source": "CoventryLive",
+   "title": "'I used Class A drugs to mask my ADHD symptoms - if I can change my life then so can you'",
+   "published": "2026-12-25T11:02:00.000Z",
+   "category": "drugs",
+   "court": false,
+   "streets": [],
+   "areas": [],
+   "place": null,
+   "tags": [
+    "Real Life",
+    "Premium",
+    "Health"
+   ],
+   "police": {
+    "status": "unplaced"
+   }
   }
  ]
 }
